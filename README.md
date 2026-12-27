@@ -22,14 +22,15 @@ Both products are pre-release. Early access is by invitation.
 ## How I work
 
 - **Spec first, plan first.** Nothing is "working" until it has been tested against real data.
-- - **An automated software team.** An orchestrator dispatches coding, review, security and measurement agents across the group's repositories; I set the goals, read the reports and merge.
-  - - **Approvals that speed work up.** A human is asked only when it matters, and the answer is one tap.
-   
-    - ## Stack
-   
-  - `TypeScript` `Next.js` `Supabase / Postgres` `MS SQL (LOGO)` `Python` `Ansible` `Hetzner` `Tailscale`
-- ## Elsewhere
+- **An automated software team.** An orchestrator dispatches coding, review, security and measurement agents across the group's repositories; I set the goals, read the reports and merge.
+- **Approvals that speed work up.** A human is asked only when it matters, and the answer is one tap.
+
+## Stack
+
+`TypeScript` `Next.js` `Supabase / Postgres` `MS SQL (LOGO)` `Python` `Ansible` `Hetzner` `Tailscale`
+
+## Elsewhere
+
 - Web — [bigsafehealth.com.tr](https://bigsafehealth.com.tr)
-- - LinkedIn — [linkedin.com/in/drbilginer](https://linkedin.com/in/drbilginer)
-  - - ORCID — [0009-0008-5391-016X](https://orcid.org/0009-0008-5391-016X)
-    - 
+- LinkedIn — [linkedin.com/in/drbilginer](https://linkedin.com/in/drbilginer)
+- ORCID — [0009-0008-5391-016X](https://orcid.org/0009-0008-5391-016X)
