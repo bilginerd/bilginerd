@@ -3,8 +3,8 @@
 **Occupational physician · Founder · Hands-on builder**
 
 [![BigSafeHealth](https://img.shields.io/badge/BigSafeHealth-website-0A66C2?style=flat-square)](https://bigsafehealth.com.tr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-drbilginer-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/drbilginer)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5391--016X-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0008-5391-016X)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-drbilginer-0A66C2?style=flat-square)](https://linkedin.com/in/drbilginer)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0008--5391--016X-A6CE39?style=flat-square)](https://orcid.org/0009-0008-5391-016X)
 
 ---
 
